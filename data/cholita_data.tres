@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=2 format=3 uid="uid://vpb5xyeijt8h"]
+
+[ext_resource type="Script" uid="uid://ouqfjk0e83r7" path="res://data/CharacterData.gd" id="1_ymcoj"]
+
+[resource]
+script = ExtResource("1_ymcoj")
+name = "Cholita"
+sprite_folder = "res://characters/cholita/"
+speed = 220.0
+jump_force = 400.0
+attack_punch_damage = 10
+scale_factor = 3.0
+attack_kick_damage = 15
+push_force = 500.0
+max_health = 100
+metadata/_custom_type_script = "uid://ouqfjk0e83r7"

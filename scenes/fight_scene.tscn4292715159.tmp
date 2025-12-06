@@ -1,0 +1,71 @@
+[gd_scene load_steps=6 format=3 uid="uid://cp8lpp4pqu6dp"]
+
+[ext_resource type="Script" uid="uid://dxfu7i7ev2nq5" path="res://scripts/fight_scene.gd" id="1_p8b18"]
+[ext_resource type="PackedScene" uid="uid://c2r6udansybie" path="res://characters/base/Hero.tscn" id="2_nff5x"]
+[ext_resource type="PackedScene" uid="uid://dac0b334jeb1f" path="res://characters/base/Enemy.tscn" id="3_gksjr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_keksv"]
+size = Vector2(1149, 204)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nff5x"]
+size = Vector2(28, 491)
+
+[node name="FightScene" type="Node2D"]
+position = Vector2(4, 4)
+script = ExtResource("1_p8b18")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(4, 4)
+scale = Vector2(0.6708333, 1.151852)
+
+[node name="DialogueBox" type="Label" parent="."]
+offset_left = -376.0
+offset_top = 213.0
+offset_right = 360.0
+offset_bottom = 275.0
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(-610, 451)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+position = Vector2(609, -197)
+shape = SubResource("RectangleShape2D_keksv")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Hero" parent="." instance=ExtResource("2_nff5x")]
+position = Vector2(-473, 177)
+is_player = null
+ia_aggressiveness = null
+
+[node name="Enemy" parent="." instance=ExtResource("3_gksjr")]
+position = Vector2(457, 151)
+is_player = false
+ia_aggressiveness = null
+
+[node name="PARED" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PARED"]
+position = Vector2(-590, -75.5)
+shape = SubResource("RectangleShape2D_nff5x")
+
+[node name="PARED2" type="StaticBody2D" parent="."]
+position = Vector2(1175, 23)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PARED2"]
+position = Vector2(-590, -75.5)
+shape = SubResource("RectangleShape2D_nff5x")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="HeroHealth" type="TextureProgressBar" parent="UI"]
+offset_left = -513.0
+offset_top = -288.0
+offset_right = -107.0
+offset_bottom = -245.0
+
+[node name="EnemyHealth" type="TextureProgressBar" parent="UI"]
+offset_left = 152.0
+offset_top = -285.0
+offset_right = 496.0
+offset_bottom = -219.0

@@ -1,0 +1,29 @@
+{
+	"1": {
+		"background": "res://assets/backgrounds/wo.png",
+		"enemy_data": "res://data/policia_data.tres",
+		"enemy_name": "Policía",
+		"dialogues": [
+			{ "hero": "¡No dejaré que abuses del pueblo!" },
+			{ "enemy": "¡La ley soy yo!" }
+		]
+	},
+	"2": {
+		"background": "res://assets/backgrounds/mina.png",
+		"enemy_data": "res://data/tio_data.tres",
+		"enemy_name": "Tio",
+		"dialogues": [
+			{ "hero": "¡No temo a tus máscaras!" },
+			{ "enemy": "¡Prepárate para el infierno!" }
+		]
+	},
+	"3": {
+		"background": "res://assets/backgrounds/Calles.png",
+		"enemy_data": "res://data/cholita_data.tres",
+		"enemy_name": "Tio",
+		"dialogues": [
+			{ "hero": "¡El pueblo no se vende!" },
+			{ "enemy": "¡Veremos quién manda aquí!" }
+		]
+	}
+}

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=2 format=3 uid="uid://brldwk65edfi6"]
+
+[ext_resource type="Script" uid="uid://ouqfjk0e83r7" path="res://data/CharacterData.gd" id="1_7t104"]
+
+[resource]
+script = ExtResource("1_7t104")
+name = "Tio"
+sprite_folder = "res://characters/tio/"
+speed = 500.0
+jump_force = 600.0
+attack_punch_damage = 25
+scale_factor = 0.7
+attack_kick_damage = 12
+push_force = 20.0
+max_health = 400
+metadata/_custom_type_script = "uid://ouqfjk0e83r7"

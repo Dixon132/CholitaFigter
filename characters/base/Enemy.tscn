@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3 uid="uid://dac0b334jeb1f"]
+
+[ext_resource type="Script" uid="uid://y2lk4o2sifgo" path="res://characters/base/PlayerBase.gd" id="1_ur0ya"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ur0ya"]
+size = Vector2(137, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w6etn"]
+size = Vector2(139, 159)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_or65q"]
+size = Vector2(15.666668, 193.54839)
+
+[node name="Enemy" type="CharacterBody2D"]
+script = ExtResource("1_ur0ya")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(2, 2)
+
+[node name="HitBox" type="Area2D" parent="."]
+disable_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(56.5, 1.5)
+shape = SubResource("RectangleShape2D_ur0ya")
+debug_color = Color(0.12366129, 3.3968277e-05, 0.149329, 0.41960785)
+
+[node name="HurtBox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(-22.5, 1.5)
+shape = SubResource("RectangleShape2D_w6etn")
+debug_color = Color(0.6583691, 0.13507345, 0.8470146, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2.9802322e-08, -3)
+scale = Vector2(3, 0.465)
+shape = SubResource("RectangleShape2D_or65q")
+debug_color = Color(0, 0.6413362, 0.34087315, 0.41960785)

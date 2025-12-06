@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3 uid="uid://c2r6udansybie"]
+
+[ext_resource type="Script" uid="uid://y2lk4o2sifgo" path="res://characters/base/PlayerBase.gd" id="1_4rto7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mcv1o"]
+size = Vector2(40, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4rto7"]
+size = Vector2(26, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pqjgd"]
+size = Vector2(8.666667, 85.268814)
+
+[node name="Hero" type="CharacterBody2D"]
+script = ExtResource("1_4rto7")
+is_player = null
+ia_aggressiveness = null
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+
+[node name="HitBox" type="Area2D" parent="."]
+disable_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(10, -26)
+shape = SubResource("RectangleShape2D_mcv1o")
+
+[node name="HurtBox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+position = Vector2(1, -26)
+shape = SubResource("RectangleShape2D_4rto7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, -26.000002)
+scale = Vector2(3, 0.465)
+shape = SubResource("RectangleShape2D_pqjgd")
+one_way_collision = true

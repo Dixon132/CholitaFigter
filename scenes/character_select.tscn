@@ -1,0 +1,56 @@
+[gd_scene load_steps=4 format=3 uid="uid://uatvobshrdas"]
+
+[ext_resource type="Script" uid="uid://dyjl0mysarfa7" path="res://scripts/character_select.gd" id="1_x8mhf"]
+[ext_resource type="Texture2D" uid="uid://c0okd3hptbisg" path="res://assets/retratos/cholitafinal1 (1).png" id="2_bow2h"]
+[ext_resource type="Texture2D" uid="uid://dgbpbj2j77noo" path="res://assets/backgrounds/Lago.png" id="3_bow2h"]
+
+[node name="CharacterSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_x8mhf")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 326.00003
+offset_top = 165.00003
+offset_right = 978.0
+offset_bottom = 290.1976
+scale = Vector2(0.7650162, 0.76959217)
+columns = 4
+
+[node name="TextureButton" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_bow2h")
+
+[node name="TextureButton2" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_bow2h")
+
+[node name="TextureButton3" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_bow2h")
+
+[node name="TextureButton4" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_bow2h")
+
+[node name="LabelDescription" type="Label" parent="."]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 384.0
+offset_right = 773.0
+offset_bottom = 452.0
+
+[node name="ConfirmButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 463.0
+offset_top = 488.0
+offset_right = 653.0
+offset_bottom = 533.0
+text = "CONTINUAR"
+
+[node name="Lago" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(582, 346)
+scale = Vector2(0.8300782, 0.8300782)
+texture = ExtResource("3_bow2h")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=2 format=3 uid="uid://b5hy0ph73upj3"]
+
+[ext_resource type="Script" uid="uid://ouqfjk0e83r7" path="res://data/CharacterData.gd" id="1_srkxl"]
+
+[resource]
+script = ExtResource("1_srkxl")
+name = "Policia"
+sprite_folder = "res://characters/policia/"
+speed = 240.0
+jump_force = 400.0
+attack_punch_damage = 15
+scale_factor = 0.3
+attack_kick_damage = 20
+push_force = 150.0
+max_health = 200
+voice_type = "male"
+metadata/_custom_type_script = "uid://ouqfjk0e83r7"
